@@ -19,7 +19,7 @@
     <dependencies>
       <group targetFramework=".NETnanoFramework1.0">
         <dependency id="nanoFramework.CoreLibrary" version="2.0.0-preview.137" />
-        <dependency id="nanoFramework.System.Math" version="2.0.0-preview.42" />
+        <dependency id="nanoFramework.System.Math" version="2.0.0-preview.47" />
       </group>
     </dependencies>
   </metadata>
